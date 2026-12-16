@@ -124,10 +124,15 @@ export const PROVIDERS: Record<ProviderId, ProviderSpec> = {
     // Deliberately explicit: OpenRouter's catalogue changes constantly, so the
     // model is meant to be set with AI_MODEL rather than trusted from here.
     models: {
-      cheap: "google/gemini-2.0-flash-lite-001",
+      // Checked live on 16 Dec 2026. The previous value here,
+      // google/gemini-2.0-flash-lite-001, had been withdrawn: the fallback was
+      // as dead as the model it was meant to rescue. Run `npm run check:models`
+      // rather than trusting this -- the catalogue decays.
+      cheap: "google/gemini-2.5-flash-lite",
       standard: "anthropic/claude-sonnet-4.5",
     },
-    notes: "One key for many models. Set AI_MODEL to choose one.",
+    notes:
+      "One key for many models. Set the model in Settings; run `npm run check:models` to see what is still served.",
   },
 
   ollama: {

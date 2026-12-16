@@ -19,3 +19,10 @@ ver.mts
 inspect.mts
 .env*
 !.env.example
+
+# Working notes. Deliberately local: scratchpad for in-flight ideas, while
+# PLAN.md stays the committed record.
+NOTES.local.md
+
+# Agent worktrees. Each is its own checkout; never part of this one.
+.claude/worktrees/
